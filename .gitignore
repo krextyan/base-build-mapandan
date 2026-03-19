@@ -1,0 +1,13 @@
+node_modules/
+dist/
+base-build-mapandan/
+.env
+.env.local
+.env.*.local
+cache/
+artifacts/
+typechain-types/
+coverage/
+coverage.json
+*.tsbuildinfo
+.DS_Store
